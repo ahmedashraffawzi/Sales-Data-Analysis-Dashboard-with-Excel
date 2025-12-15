@@ -3,7 +3,7 @@
 
 This project consists of **four fully interactive and interconnected dashboards** built in **Microsoft Excel**. These dashboards analyze a **real company dataset** and deliver actionable insights through a **seamless navigation experience**.
 
-![Status](https://img.shields.io/badge/project-Excel%20shboard series was designed to provide a **360° view of business performance** across sales, products, customers, and shipping.  
+view of business performance** across sales, products, customers, and shipping.  
 Each dashboard is **fully interactive**, linked through a **side navigation panel**, and styled with a **consistent dark theme with green/blue accents**.
 
 ---
